@@ -1,4 +1,4 @@
-# Roteiro de prints para o KS
+# Roteiro de prints para a apresentação
 
 Guia para capturar as evidências da parte prática do compartilhamento
 **"O que é e como criar um MCP Server?"**. Não haverá desenvolvimento ao vivo:

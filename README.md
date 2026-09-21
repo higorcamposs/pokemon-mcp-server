@@ -287,9 +287,11 @@ allowlists. Veja a [configuração de Host, Origin e porta](docs/conectar-client
 
 Se `/health` funciona, mas o cliente não conecta, execute o smoke test para
 separar um problema do servidor de um problema específico do cliente. Veja o
-[diagnóstico detalhado](docs/conectar-cliente.md#diagnostico).
+[diagnóstico detalhado](docs/conectar-cliente.md#diagnóstico).
 
 ## Documentação
+
+📑 [Apresentação — O que é e como criar um MCP Server?](docs/apresentacao-mcp-server.pdf)
 
 ### Para usar o servidor
 
