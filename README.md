@@ -17,6 +17,27 @@ projeto apenas consulta, valida e resume os dados da PokéAPI.
 | entender cada etapa da requisição | [Como o servidor funciona](docs/como-funciona.md) |
 | estudar ou modificar o projeto | [Estudar e desenvolver](#estudar-e-desenvolver) |
 
+## Documentação
+
+📑 [Apresentação — O que é e como criar um MCP Server?](docs/apresentacao-mcp-server.pdf)
+
+### Para usar o servidor
+
+- [Conectar MCP Inspector, VS Code ou Codex](docs/conectar-cliente.md)
+- [Como o servidor funciona](docs/como-funciona.md)
+
+### Para estudar o projeto
+
+- [Versões, decisões e referências oficiais](docs/versoes-e-referencias.md)
+- [Registro de validações executadas](docs/validacao.md)
+- [Roteiro para capturar evidências da apresentação](docs/roteiro-prints.md)
+
+### Para manter e publicar
+
+- [Publicar uma nova imagem (GHCR e Docker Hub)](docs/publicar-imagem.md)
+- `compose.ghcr.yaml`: executar a imagem publicada sem clonar o repositório
+- `.env.example`: referência completa das variáveis de ambiente
+
 ## Quickstart em cinco minutos
 
 ### 1. Pré-requisito
@@ -288,26 +309,5 @@ allowlists. Veja a [configuração de Host, Origin e porta](docs/conectar-client
 Se `/health` funciona, mas o cliente não conecta, execute o smoke test para
 separar um problema do servidor de um problema específico do cliente. Veja o
 [diagnóstico detalhado](docs/conectar-cliente.md#diagnóstico).
-
-## Documentação
-
-📑 [Apresentação — O que é e como criar um MCP Server?](docs/apresentacao-mcp-server.pdf)
-
-### Para usar o servidor
-
-- [Conectar MCP Inspector, VS Code ou Codex](docs/conectar-cliente.md)
-- [Como o servidor funciona](docs/como-funciona.md)
-
-### Para estudar o projeto
-
-- [Versões, decisões e referências oficiais](docs/versoes-e-referencias.md)
-- [Registro de validações executadas](docs/validacao.md)
-- [Roteiro para capturar evidências da apresentação](docs/roteiro-prints.md)
-
-### Para manter e publicar
-
-- [Publicar uma nova imagem (GHCR e Docker Hub)](docs/publicar-imagem.md)
-- `compose.ghcr.yaml`: executar a imagem publicada sem clonar o repositório
-- `.env.example`: referência completa das variáveis de ambiente
 
 Distribuído sob a licença MIT. Consulte [LICENSE](LICENSE).
