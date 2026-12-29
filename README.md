@@ -8,6 +8,14 @@ O servidor **não contém um modelo de linguagem** e não precisa de chave de AP
 Quem interpreta a pergunta e escolhe uma Tool é o cliente de IA conectado; este
 projeto apenas consulta, valida e resume os dados da PokéAPI.
 
+## Qual é o tipo do Pikachu?
+
+Para responder, consulte `get_pokemon` com o nome `pikachu` e leia os tipos retornados. O recurso `pokemon://guide` explica como escolher a ferramenta e de onde vêm os dados. Ele não contém a ficha do Pikachu.
+
+Se a pergunta passar a ser “Como Pikachu e Bulbasaur se comparam?”, o prompt `compare_pokemon` fornece um roteiro para o cliente consultar as duas fichas e comparar os resultados.
+
+Veja a mesma distinção aplicada a operações de TI no [MCP Zabbix](https://github.com/higorcamposs/mcp-zabbix), onde as ferramentas podem consultar alertas ou alterar configurações.
+
 ## Escolha seu caminho
 
 | Quero... | Comece por |
